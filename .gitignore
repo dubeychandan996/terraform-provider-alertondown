@@ -1,0 +1,7 @@
+terraform-provider-alertondown
+dist/
+*.test
+.DS_Store
+.terraform/
+*.tfstate
+*.tfstate.*
