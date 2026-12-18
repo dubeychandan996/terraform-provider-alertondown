@@ -1,5 +1,7 @@
 # Terraform Provider for AlertOnDown
 
+[![OpenTofu Registry](https://img.shields.io/badge/OpenTofu%20Registry-dubeychandan996%2Falertondown-FFDA18?logo=opentofu&logoColor=black)](https://search.opentofu.org/provider/dubeychandan996/alertondown/latest)
+
 Official [Terraform](https://www.terraform.io/) & [OpenTofu](https://opentofu.org/) provider for [AlertOnDown.com](https://alertondown.com) — manage multi-ASN uptime monitors declaratively as Infrastructure-as-Code.
 
 ## Features
