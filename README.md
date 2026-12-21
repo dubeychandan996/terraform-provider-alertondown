@@ -52,3 +52,14 @@ go build -o terraform-provider-alertondown .
 - GitHub Action (CI/CD + `alertondown.yaml` Sync): [dubeychandan996/alertondown-action](https://github.com/dubeychandan996/alertondown-action)
 - Terminal Waterfall CLI: [dubeychandan996/alertondown-cli](https://github.com/dubeychandan996/alertondown-cli)
 - Multi-Agent MCP & Skills: [dubeychandan996/alertondown-mcp](https://github.com/dubeychandan996/alertondown-mcp)
+
+
+## Full AlertOnDown Developer Ecosystem
+
+- **25 Free Zero-Signup Edge Tools**: [5-in-1 Site Audit](https://alertondown.com/tools/site-audit), [Global DNS Propagation](https://alertondown.com/tools/dns-propagation), [Email Deliverability (SPF/DKIM/DMARC/RBL)](https://alertondown.com/tools/email-deliverability), [robots.txt & Sitemap Simulator](https://alertondown.com/tools/robots-sitemap-checker), [SSL Chain & PEM Decoder](https://alertondown.com/tools/ssl-chain-decoder), [SLO Burn-Rate Calculator](https://alertondown.com/tools/slo-burn-rate), [CSP Generator](https://alertondown.com/tools/csp-generator) & more at [alertondown.com/tools](https://alertondown.com/tools)
+- **Zero-API-Key GitHub Action (`v1.1.0`)**: `uses: dubeychandan996/alertondown-action@v1` with `mode: audit` (`fail-under: "80"`), `mode: seo`, `mode: email`, deploy markers & `alertondown.yaml` sync
+- **Terminal CLI (`v1.3.0`)**: `npx @alertondown/cli audit https://yourapp.com --fail-under 80` · Homebrew `brew install dubeychandan996/tap/alertondown` · Docker `ghcr.io/dubeychandan996/alertondown-cli`
+- **8 Official Zero-Dependency SDKs**: [alertondown.com/sdks](https://alertondown.com/sdks) (JS/TS, Python, Go, PHP, Rust, Ruby, Java, .NET)
+- **OpenTofu & Terraform Provider**: [search.opentofu.org/provider/dubeychandan996/alertondown](https://search.opentofu.org/provider/dubeychandan996/alertondown/latest)
+- **Hosted OAuth 2.1 MCP Server**: `https://alertondown.com/api/mcp` ([Docs](https://alertondown.com/docs/api)) · **25 Commercial Monitors Free Forever**: [alertondown.com](https://alertondown.com)
+
